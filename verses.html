@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiet Words — For Honbun</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <div id="page-curtain" class="page-curtain" aria-hidden="true"></div>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <div id="site-shell" class="site-shell">
+    <header class="masthead">
+      <a class="masthead-brand" href="index.html">Five months of us &middot; Dec 25, 2026</a>
+
+      <div class="masthead-right">
+        <nav class="masthead-nav" aria-label="Pages">
+          <a href="index.html">Front Page</a>
+          <a href="photos.html">Photos</a>
+          <a href="verses.html">Verses</a>
+          <a href="chat.html">From Our Chat</a>
+          <a href="letter.html">Letter</a>
+        </nav>
+
+        <button id="sound-toggle" class="sound-btn" type="button" aria-pressed="false">
+          <span class="sound-bars" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span class="sound-label">Sound: Off</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="view-root" data-page="verses">
+      <div class="section-intro" data-reveal>
+        <p class="kicker">Chapter 02 &middot; Quiet Words</p>
+        <h1 class="page-title">Things I think about when everything goes quiet</h1>
+        <p class="muted">A few verses and midnight notes written for you.</p>
+      </div>
+
+      <div class="editorial-columns">
+        <article class="verse-block" data-reveal data-delay="60">
+          <h2>I. Twelve O&rsquo;Clock Peace</h2>
+          <p class="verse-lines">
+            <span class="verse-stanza">
+              The whole day runs in rush and noise,<br />
+              mock tests, alarms, a crowded street&mdash;<br />
+              then midnight comes, and in your voice<br />
+              the messy world turns soft and sweet.
+            </span>
+            <span class="verse-stanza">
+              You ask why I&rsquo;m awake so late,<br />
+              you make the heaviest hours light;<br />
+              five months of watching days go by,<br />
+              and you are still my favorite night.
+            </span>
+          </p>
+        </article>
+
+        <article class="verse-block" data-reveal data-delay="140">
+          <h2>II. Maroon &amp; Gold</h2>
+          <p class="verse-lines">
+            <span class="verse-stanza">
+              Some people pass like changing seasons,<br />
+              bright for a second, quick to fade;<br />
+              you walked in looking like the reason<br />
+              every quiet wish was made.
+            </span>
+            <span class="verse-stanza">
+              In maroon and gold, you stole the room<br />
+              without a word, just being you&mdash;<br />
+              and cleared a whole week&rsquo;s heavy gloom<br />
+              with one soft <em>&ldquo;I love you tototot&rdquo;</em> too.
+            </span>
+          </p>
+        </article>
+      </div>
+
+      <article class="verse-block wide" data-reveal data-delay="80">
+        <h2>III. My Favorite Notification</h2>
+        <p class="verse-lines">
+          <span class="verse-stanza">
+            No distance, train, or sleepless hour could ever make my heart forget<br />
+            the gentle, unexpected power of every little word you&rsquo;ve sent.
+          </span>
+          <span class="verse-stanza">
+            Five months of <em>&ldquo;mwah&rdquo;</em>, of <em>&ldquo;u dum dum&rdquo;</em>, of choosing stairs and sharing snacks&mdash;<br />
+            no matter what the years become, I&rsquo;m never, ever looking back.
+          </span>
+        </p>
+      </article>
+
+      <div class="prose-notes">
+        <blockquote class="prose-note" data-reveal data-delay="80">
+          <h3>The Soft Quiet</h3>
+          <p>
+            Sometimes I look at you&mdash;or even just at a picture of you in
+            the middle of an ordinary afternoon&mdash;and realize you feel less
+            like someone I&rsquo;m simply dating and more like a piece of home I
+            didn&rsquo;t know I was looking for.
+          </p>
+        </blockquote>
+
+        <blockquote class="prose-note" data-reveal data-delay="140">
+          <h3>Written in Details</h3>
+          <p>
+            I notice the tiny things more than I probably say out loud. The way
+            you worry about my headaches when I don&rsquo;t sleep, the way you
+            still send <em>&ldquo;im proud of uuu&rdquo;</em> when I&rsquo;m in
+            my head, and how even a thirty-minute call promise turns into hours
+            because neither of us wants to hang up.
+          </p>
+        </blockquote>
+
+        <blockquote class="prose-note" data-reveal data-delay="180">
+          <h3>Sunday Morning</h3>
+          <p>
+            You feel like a Sunday morning in a life that&rsquo;s always
+            rushing. Five months is only the opening page, Honbun&mdash;there
+            are still so many exams to beat together, Lindt boxes to share, and
+            movies left to fall asleep to.
+          </p>
+        </blockquote>
+      </div>
+
+      <nav class="page-pager" aria-label="Chapter navigation">
+        <a class="pager-link" href="photos.html">&larr; Snapshots</a>
+        <a class="pager-link" href="chat.html">Next: From Our Chat &rarr;</a>
+      </nav>
+    </main>
+
+    <footer class="footer">
+      <p>Made for Akshara &middot; Christmas 2026</p>
+      <button id="replay-cover" class="replay-cover-btn" type="button">Replay front cover</button>
+    </footer>
+  </div>
+
+  <script defer src="app.js"></script>
+</body>
+</html>
