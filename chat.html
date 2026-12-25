@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>From Our Chat — For Honbun</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <div id="page-curtain" class="page-curtain" aria-hidden="true"></div>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <div id="site-shell" class="site-shell">
+    <header class="masthead">
+      <a class="masthead-brand" href="index.html">Five months of us &middot; Dec 25, 2026</a>
+
+      <div class="masthead-right">
+        <nav class="masthead-nav" aria-label="Pages">
+          <a href="index.html">Front Page</a>
+          <a href="photos.html">Photos</a>
+          <a href="verses.html">Verses</a>
+          <a href="chat.html">From Our Chat</a>
+          <a href="letter.html">Letter</a>
+        </nav>
+
+        <button id="sound-toggle" class="sound-btn" type="button" aria-pressed="false">
+          <span class="sound-bars" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span class="sound-label">Sound: Off</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="view-root" data-page="chat">
+      <div class="section-intro row-between" data-reveal>
+        <div>
+          <p class="kicker">Chapter 03 &middot; From Our DMs</p>
+          <h1 class="page-title">Little lines worth keeping</h1>
+        </div>
+        <button id="cycle-quotes" class="text-link-btn" type="button">
+          Turn page &middot; Read more &rarr;
+        </button>
+      </div>
+
+      <!-- Interactive Memory Capsule -->
+      <section id="capsule-box" class="capsule-box" data-reveal data-delay="60">
+        <div class="capsule-head">
+          <span id="capsule-date" class="capsule-tag">Memory Capsule</span>
+          <button id="capsule-next" class="text-link-btn" type="button">Draw another line &rarr;</button>
+        </div>
+        <div id="capsule-body" class="capsule-body"></div>
+      </section>
+
+      <div class="quotes-stage">
+        <div id="quotes-list" class="quotes-list" data-reveal data-delay="100"></div>
+      </div>
+
+      <hr class="hairline" />
+
+      <section data-reveal data-delay="120">
+        <p class="kicker">Shared Language</p>
+        <h2 class="chapters-heading">Our little glossary</h2>
+        <div class="glossary-box">
+          <div id="glossary-terms" class="glossary-terms"></div>
+          <div id="glossary-def" class="glossary-def" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <nav class="page-pager" aria-label="Chapter navigation">
+        <a class="pager-link" href="verses.html">&larr; Quiet Words</a>
+        <a class="pager-link" href="letter.html">Next: Your Letter &rarr;</a>
+      </nav>
+    </main>
+
+    <footer class="footer">
+      <p>Made for Akshara &middot; Christmas 2026</p>
+      <button id="replay-cover" class="replay-cover-btn" type="button">Replay front cover</button>
+    </footer>
+  </div>
+
+  <script defer src="app.js"></script>
+</body>
+</html>
