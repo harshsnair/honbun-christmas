@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Honbun — Christmas 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="envelope-locked">
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <div id="page-curtain" class="page-curtain" aria-hidden="true"></div>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- 3D Folding Wax-Sealed Envelope Cover -->
+  <section id="cover" class="cover" aria-label="Christmas letter cover">
+    <div class="envelope-wrap">
+      <div class="envelope-flap" aria-hidden="true"></div>
+      <div class="envelope-card">
+        <svg class="botanical-flourish" viewBox="0 0 140 36" aria-hidden="true">
+          <path class="botanical-path" d="M12,24 Q42,10 70,18 Q98,26 128,12" />
+          <path class="botanical-path" d="M46,16 Q52,6 60,12" />
+          <path class="botanical-path" d="M78,19 Q86,28 94,20" />
+          <circle class="botanical-berry" cx="68" cy="17" r="2.6" />
+          <circle class="botanical-berry" cx="74" cy="20" r="2.2" />
+        </svg>
+
+        <p class="cover-date">December 25, 2026</p>
+        <h1 class="cover-title">For Honbun</h1>
+        <p class="cover-note">
+          A small corner of quiet things I wanted to give you for Christmas,
+          after five months of us.
+        </p>
+
+        <button id="open-btn" class="open-btn" type="button">
+          <span class="seal-dot" aria-hidden="true"></span>
+          <span>Open this</span>
+        </button>
+
+        <p class="cover-sound-hint">Includes gentle music-box audio (mute anytime)</p>
+        <p class="cover-from">From Harsh</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Persistent Shell -->
+  <div id="site-shell" class="site-shell" hidden>
+    <header class="masthead">
+      <a class="masthead-brand" href="index.html">Five months of us &middot; Dec 25, 2026</a>
+
+      <div class="masthead-right">
+        <nav class="masthead-nav" aria-label="Pages">
+          <a href="index.html">Front Page</a>
+          <a href="photos.html">Photos</a>
+          <a href="verses.html">Verses</a>
+          <a href="chat.html">From Our Chat</a>
+          <a href="letter.html">Letter</a>
+        </nav>
+
+        <button id="sound-toggle" class="sound-btn" type="button" aria-pressed="false">
+          <span class="sound-bars" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span class="sound-label">Sound: Off</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="view-root" data-page="home">
+      <section class="intro">
+        <p class="kicker" data-reveal data-delay="40">Christmas Morning &middot; For Akshara</p>
+        <h1 class="display-title" data-reveal data-delay="120">
+          Merry Christmas,<br />
+          <span class="honbun-highlight">
+            my Honbun.
+            <svg class="honbun-underline" viewBox="0 0 220 12" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M2,8 Q75,2 145,7 T218,5" />
+            </svg>
+          </span>
+        </h1>
+
+        <p class="intro-paragraph" data-reveal data-delay="210">
+          I used to think love was supposed to sound loud, like fireworks or
+          grand speeches. Then five months with you taught me it&rsquo;s
+          actually quiet&mdash;it&rsquo;s the way a tired evening softens the
+          second you pick up at midnight, the comfort of knowing you&rsquo;re
+          there after long days and endless mocks, and the calm certainty that
+          out of all the noise in this world, my favorite place is right beside
+          you.
+        </p>
+
+        <figure class="hero-print tilt-card" data-photo="cheek" data-reveal data-delay="300">
+          <div class="tilt-sheen" aria-hidden="true"></div>
+          <img
+            src="assets/photos/cheek-selfie.png"
+            alt="Harsh smiling beside Akshara resting her cheek on her hand"
+          />
+          <figcaption>
+            <span class="cap-hand">Five months in and you still make me grin like this.</span>
+            <span class="cap-meta">Dec 18, 2026</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <hr class="hairline" />
+
+      <section data-reveal data-delay="80">
+        <h2 class="chapters-heading">Chapters inside</h2>
+        <div class="chapter-index">
+          <a class="chapter-row" href="photos.html">
+            <span class="chapter-num">01</span>
+            <div class="chapter-info">
+              <strong>Snapshots</strong>
+              <span>A flickable Polaroid stack &amp; prints from chat</span>
+            </div>
+            <span class="chapter-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+
+          <a class="chapter-row" href="verses.html">
+            <span class="chapter-num">02</span>
+            <div class="chapter-info">
+              <strong>Quiet Words</strong>
+              <span>Short verses &amp; midnight paragraphs for you</span>
+            </div>
+            <span class="chapter-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+
+          <a class="chapter-row" href="chat.html">
+            <span class="chapter-num">03</span>
+            <div class="chapter-info">
+              <strong>From Our Chat</strong>
+              <span>Memory capsule, real lines &amp; our little glossary</span>
+            </div>
+            <span class="chapter-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+
+          <a class="chapter-row" href="letter.html">
+            <span class="chapter-num">04</span>
+            <div class="chapter-info">
+              <strong>Your Christmas Letter</strong>
+              <span>Everything I wanted to tell you honestly, and an apology</span>
+            </div>
+            <span class="chapter-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Made for Akshara &middot; Christmas 2026</p>
+      <button id="replay-cover" class="replay-cover-btn" type="button">Replay front cover</button>
+    </footer>
+  </div>
+
+  <!-- Minimal Photo Viewer -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="lb-backdrop" data-close></div>
+    <figure class="lb-frame">
+      <button class="lb-close" type="button" aria-label="Close photo" data-close>&times;</button>
+      <img id="lb-img" alt="" />
+      <figcaption class="lb-caption">
+        <strong id="lb-title"></strong>
+        <p id="lb-story"></p>
+        <div class="lb-nav">
+          <button class="text-link-btn" type="button" data-lb-prev>&larr; Previous</button>
+          <button class="text-link-btn" type="button" data-lb-next>Next &rarr;</button>
+        </div>
+      </figcaption>
+    </figure>
+  </div>
+
+  <script defer src="app.js"></script>
+</body>
+</html>
