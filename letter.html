@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Letter — For Honbun</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <div id="page-curtain" class="page-curtain" aria-hidden="true"></div>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <div id="site-shell" class="site-shell">
+    <header class="masthead">
+      <a class="masthead-brand" href="index.html">Five months of us &middot; Dec 25, 2026</a>
+
+      <div class="masthead-right">
+        <nav class="masthead-nav" aria-label="Pages">
+          <a href="index.html">Front Page</a>
+          <a href="photos.html">Photos</a>
+          <a href="verses.html">Verses</a>
+          <a href="chat.html">From Our Chat</a>
+          <a href="letter.html">Letter</a>
+        </nav>
+
+        <button id="sound-toggle" class="sound-btn" type="button" aria-pressed="false">
+          <span class="sound-bars" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span class="sound-label">Sound: Off</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="view-root" data-page="letter">
+      <article class="stationery" data-reveal>
+        <p class="letter-meta">Chapter 04 &middot; December 25, 2026</p>
+        <h1 class="letter-salutation">Dear Honbun,</h1>
+
+        <div class="letter-prose">
+          <p data-reveal data-delay="80">
+            Merry Christmas, Akshara. Five months might sound small on a
+            calendar, yet somehow you&rsquo;ve filled them with enough warmth,
+            midnight laughter, and quiet reassurance to change what peace feels
+            like to me.
+          </p>
+
+          <p data-reveal data-delay="140">
+            I love who we are in the middle of real life&mdash;not just on
+            dressed-up days, though you took my breath away in that maroon
+            saree&mdash;but on tired evenings after Aakash, through maths horror
+            stories and UCEED mock rants, when I&rsquo;m hunting down a Blinkit
+            Sharpie for you, or when a quick check-in turns into talking past
+            midnight because your voice makes everything feel lighter.
+          </p>
+
+          <p class="apology-paragraph" data-reveal data-delay="200">
+            Before this year ends, there is something I want to say to you
+            honestly and from the heart: if there was ever a single moment across
+            these five months where I kept you up too late, spoke carelessly,
+            overstepped, or ever made you feel even a little bit uncomfortable,
+            I am truly sorry. You deserve to feel safe, respected, and
+            completely at ease with me at all times. Your comfort and your trust
+            matter to me more than anything, and I always want to be someone who
+            protects your peace.
+          </p>
+
+          <p data-reveal data-delay="260">
+            Thank you for being gentle with me, for letting me hold the phone
+            while you fix your lipstick, for worrying about my sleep, and for
+            loving me <em>tototot</em> even on chaotic days. Here&rsquo;s to
+            month six, Lindt chocolates, watching Titanic and Avengers tucked
+            away together, beating every exam ahead of us, and choosing you all
+            over again in 2027.
+          </p>
+        </div>
+
+        <div class="letter-bottom" data-reveal data-delay="320">
+          <div>
+            <p class="letter-signature">Always yours,<br />Harsh</p>
+            <svg class="signature-svg" viewBox="0 0 150 22" aria-hidden="true">
+              <path class="signature-stroke" d="M4,15 Q38,4 72,13 T146,9" />
+            </svg>
+          </div>
+
+          <button id="wax-press-btn" class="wax-press-btn" type="button">
+            <span>Seal &amp; keep this note</span>
+          </button>
+        </div>
+      </article>
+
+      <nav class="page-pager" aria-label="Chapter navigation">
+        <a class="pager-link" href="chat.html">&larr; From Our Chat</a>
+        <a class="pager-link" href="index.html">Back to Front Page &rarr;</a>
+      </nav>
+    </main>
+
+    <footer class="footer">
+      <p>Made for Akshara &middot; Christmas 2026</p>
+      <button id="replay-cover" class="replay-cover-btn" type="button">Replay front cover</button>
+    </footer>
+  </div>
+
+  <script defer src="app.js"></script>
+</body>
+</html>
